@@ -3,7 +3,7 @@ name = "data-gov-uk"
 version = "0.1.0"
 description = "API to access, search, filter, and get data from data.gov.uk"
 authors = [
-    {name = "Dev Anand Anbarasu",email = "anand26dev@gmail.com"}
+    {name = "Dev Anand Anbarasu"}
 ]
 license = {text = "MIT"}
 readme = "README.md"
